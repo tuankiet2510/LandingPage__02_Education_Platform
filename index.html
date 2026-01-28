@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- reset -->
+    <link rel="stylesheet" href="./assets/css/reset.css" />
+    <!-- style -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Sen:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- favicon -->
+    <link rel="apple-touch-icon" sizes="57x57" href="./assets/image/favicon/apple-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="./assets/image/favicon/apple-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="./assets/image/favicon/apple-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="./assets/image/favicon/apple-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="./assets/image/favicon/apple-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="./assets/image/favicon/apple-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="./assets/image/favicon/apple-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="./assets/image/favicon/apple-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/image/favicon/apple-icon-180x180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/image/favicon/android-icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/image/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./assets/image/favicon/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/image/favicon/favicon-16x16.png" />
+    <!-- Cung cấp thông tin cho browser hoặc hdh hiểu được trang web,manifest tham gia cấu hình biểu tượng  -->
+    <!-- sửa lại đường dẫn src trong manifest.json -->
+    <link rel="manifest" href="./assets/image/favicon/manifest.json" />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
+    <meta name="theme-color" content="#ffffff" />
+  </head>
+  <body>
+    <!-- header -->
+    <!--     header.fixed-header>.main-content>body>a>img.logo^nav.nav-bar>ul.list>li*4.item>a{Home}^^.actions>a -->
+    <header class="fixed-header">
+      <div class="main-content header">
+        <nav class="nav-bar">
+          <!-- ========== Logo ========== -->
+          <a href="#"><img src="./assets/image/logo.svg" alt="Lesson" class="logo" /></a>
+          <!-- ========== Navigation ========== -->
+          <ul class="list">
+            <li class="item">
+              <a href="">Home</a>
+            </li>
+            <li class="item">
+              <a href="">Courses</a>
+            </li>
+            <li class="item">
+              <a href="">Pricing</a>
+            </li>
+            <li class="item">
+              <a href="">Reviews</a>
+            </li>
+          </ul>
+          <!-- ========== Action ========== -->
+
+          <div class="actions">
+            <a href="#" class="btn action-sign-in">Sign in</a>
+            <a href="#!" class="btn small-btn action-sign-up">Sign up</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- main -->
+    <main>
+      <!-- hero -->
+      <section class="hero">
+        <div class="main-content hero__body">
+          <!-- hero left -->
+          <figure class="hero__media">
+            <img src="./assets/image/hero-img.png" alt="hero image" class="hero__img" />
+            <div class="hero__summary">
+              <div class="hero__list">
+                <div class="hero__item">
+                  <div class="icon hero-item__icon">
+                    <img src="./assets/image/hero-item1.png" alt="hero item 1" />
+                  </div>
+                  <div class="hero-item__info">
+                    <a href="#!" class="hero-item__qty">20 Courses</a>
+                    <a href="#!" class="hero-item__category">UI/UX Design</a>
+                  </div>
+                </div>
+
+                <div class="hero__item">
+                  <div class="icon hero-item__icon">
+                    <img src="./assets/image/hero-item2.png" alt="hero item 2" />
+                  </div>
+                  <div class="hero-item__info">
+                    <a href="#!" class="hero-item__qty">20 Courses</a>
+                    <a href="#!" class="hero-item__category">Development</a>
+                  </div>
+                </div>
+                <div class="hero__item">
+                  <div class="icon hero-item__icon">
+                    <img src="./assets/image/hero-item3.png" alt="hero item 3" />
+                  </div>
+                  <div class="hero-item__info">
+                    <a href="#!" class="hero-item__qty">20 Courses</a>
+                    <a href="#!" class="hero-item__category">Marketing</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </figure>
+          <!-- hero right -->
+          <section class="hero__content">
+            <h1 class="hero__heading heading heading1">Learn without limits and spread knowledge.</h1>
+            <p class="hero__desc desc">
+              Build new skills for that “this is my year” feeling with courses, certificates, and degrees from
+              world-class universities and companies.
+            </p>
+            <div class="hero__cta-course">
+              <a href="" class="hero__btn btn">See Courses</a>
+              <button class="hero__watch-video">
+                <div class="hero__watch-icon icon">
+                  <img src="./assets/image/watch-vid.png" alt="" />
+                </div>
+                <span>Watch Video</span>
+              </button>
+            </div>
+            <p class="hero-body__desc desc">Recent engagement</p>
+            <p class="hero-body__stats desc">
+              <strong>50K</strong>
+              Students
+              <strong>70+</strong>
+              Courses
+            </p>
+          </section>
+        </div>
+      </section>
+
+      <!-- popular courses -->
+      <section class="popular-courses mt-200">
+        <div class="main-content">
+          <!-- popular top -->
+          <div class="popular-courses__top flex-sb-center">
+            <div class="popular-courses__info">
+              <h2 class="popular-courses__heading heading heading2">Our popular courses</h2>
+              <p class="popular-courses__desc">
+                Build new skills with new trendy courses and shine for the next future career.
+              </p>
+            </div>
+            <div class="popular-courses__control controls">
+              <button class="popular-courses__slide-btn slide-left icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="7" height="13" viewBox="0 0 7 13" fill="none">
+                  <path
+                    d="M6.5 0.5L0.5 6.5L6.5 12.5"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <button class="popular-courses__slide-btn slide-right icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="7" height="13" viewBox="0 0 7 13" fill="none">
+                  <path
+                    d="M0.5 0.5L6.5 6.5L0.5 12.5"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <!-- popular bot -->
+          <!-- div.course-list.flex-sb-center>div.popular-courses__item*3>a>img.thumb+div.info>div.head.flex-sb-center>h3.title+div.rating.flex-sb-center>img.star+span.rate-value^^p.desc+div.foot>span.price+button.btn.book-btn -->
+          <div class="popular-courses__wrapper list-wrapper">
+            <div class="popular-courses__list flexbox-sb-center-mt55-list">
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item__thumb">
+                  <img src="./assets/image/thumb1.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">UI/UX design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item__thumb">
+                  <img src="./assets/image/thumb2.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">UI/UX design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item_thumb">
+                  <img src="./assets/image/thumb3.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">Web App design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item__thumb">
+                  <img src="./assets/image/thumb1.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">UI/UX design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item__thumb">
+                  <img src="./assets/image/thumb2.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">UI/UX design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item_thumb">
+                  <img src="./assets/image/thumb3.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">Web App design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item__thumb">
+                  <img src="./assets/image/thumb1.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">UI/UX design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item__thumb">
+                  <img src="./assets/image/thumb2.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">UI/UX design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+              <article class="popular-courses__item flexitem-33width">
+                <figure class="popular-item_thumb">
+                  <img src="./assets/image/thumb3.png" alt="" class="course-item__img thumb-img" />
+                </figure>
+                <section class="course-item__info">
+                  <div class="course-item__head flex-sb-center">
+                    <h3 class="course-item__title">Web App design</h3>
+                    <div class="course-item__rating flex-sb-center">
+                      <!-- <img src="./assets/image/star.svg" alt="star" class="star" /> -->
+                      <div class="course-item__star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                          <path
+                            d="M8.55945 0L10.5801 6.21885H17.119L11.8289 10.0623L13.8495 16.2812L8.55945 12.4377L3.26938 16.2812L5.29001 10.0623L-6.00815e-05 6.21885H6.53882L8.55945 0Z"
+                            fill="#FEA31B"
+                          />
+                        </svg>
+                      </div>
+                      <span class="course-item__rate-value">4.5</span>
+                    </div>
+                  </div>
+                  <p class="course-item__desc">Get the best course, gain knowledge and shine for your future career.</p>
+                  <div class="course-item__foot flex-sb-center">
+                    <span class="course-item__price">$120.75</span>
+                    <button class="btn small-btn course-item__book-btn">Book Now</button>
+                  </div>
+                </section>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- feedback -->
+      <!-- sửa lại phần code slide js -->
+      <section class="feedback mt-200">
+        <div class="main-content">
+          <!-- .feedback-list>.feedback-item*3>.info>img.avatar+p.name+p.role+.dots>span.dot*3^^.content>img.open-quote+blockquote -->
+          <div class="feedback-wrapper list-wrapper">
+            <div class="feedback__list">
+              <div class="feedback__item flex-sb-center">
+                <div class="feedback-item__info">
+                  <img src="./assets/image/avatar1.png" alt="avatar" class="feedback-item__avatar" />
+                  <p class="feedback-item__name">Peter Moor</p>
+                  <p class="feedback-item__role">Student of Web Design</p>
+                  <!-- <div class="dots">
+                  <span class="dot active-dot"></span>
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                </div> -->
+                </div>
+                <div class="feedback-item__content">
+                  <!-- <img src="./assets/image/open-quote.svg" alt="" class="open-quote" /> -->
+                  <div class="feedback-item__open-quote">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28" viewBox="0 0 30 28" fill="none">
+                      <path
+                        d="M12.9168 1.23505V6.26199C12.9168 6.94407 12.3663 7.49652 11.6875 7.49652C9.26544 7.49652 7.94779 9.99114 7.76491 14.9155H11.6875C12.3662 14.9155 12.9168 15.4688 12.9168 16.1501V26.7647C12.9168 27.4465 12.3663 27.999 11.6875 27.999H1.22938C0.550795 27.999 1.90735e-06 27.4459 1.90735e-06 26.7647V16.15C1.90735e-06 13.7896 0.237282 11.6235 0.703081 9.71055C1.1816 7.74949 1.91613 6.035 2.8858 4.61422C3.88306 3.15417 5.13161 2.00845 6.59457 1.21054C8.06863 0.407543 9.78211 0 11.688 0C12.3662 0.000516891 12.9168 0.553486 12.9168 1.23505ZM28.771 7.49696C29.4496 7.49696 30 6.94407 30 6.26294V1.23497C30 0.553488 29.4496 0.000951767 28.771 0.000951767C26.866 0.000951767 25.1517 0.408579 23.6785 1.21149C22.2148 2.00931 20.9664 3.15408 19.9693 4.61517C18.999 6.03595 18.2645 7.75052 17.786 9.71254C17.32 11.6255 17.0832 13.7917 17.0832 16.151V26.7657C17.0832 27.4476 17.6341 28 18.3125 28H28.771C29.4496 28 30 27.447 30 26.7657V16.151C30 15.4693 29.4496 14.9165 28.771 14.9165H24.9035C25.0841 9.99165 26.3828 7.49696 28.771 7.49696Z"
+                        fill="#634700"
+                      />
+                    </svg>
+                  </div>
+                  <blockquote class="feedback-item__blockquote">
+                    Not only does my resume look impressive—filled with the names and logos of world-class
+                    institutions—but these certificates also bring me closer to my career goals by validating the skills
+                    I've learned."
+                  </blockquote>
+                </div>
+              </div>
+              <div class="feedback__item flex-sb-center">
+                <div class="feedback-item__info">
+                  <img src="./assets/image/avatar2.jpg" alt="avatar" class="feedback-item__avatar" />
+                  <p class="feedback-item__name">Henry</p>
+                  <p class="feedback-item__role">Student of Web Design</p>
+                  <!-- <div class="dots">
+                  <span class="dot active-dot"></span>
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                </div> -->
+                </div>
+                <div class="feedback-item__content">
+                  <!-- <img src="./assets/image/open-quote.svg" alt="" class="open-quote" /> -->
+                  <div class="feedback-item__open-quote">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28" viewBox="0 0 30 28" fill="none">
+                      <path
+                        d="M12.9168 1.23505V6.26199C12.9168 6.94407 12.3663 7.49652 11.6875 7.49652C9.26544 7.49652 7.94779 9.99114 7.76491 14.9155H11.6875C12.3662 14.9155 12.9168 15.4688 12.9168 16.1501V26.7647C12.9168 27.4465 12.3663 27.999 11.6875 27.999H1.22938C0.550795 27.999 1.90735e-06 27.4459 1.90735e-06 26.7647V16.15C1.90735e-06 13.7896 0.237282 11.6235 0.703081 9.71055C1.1816 7.74949 1.91613 6.035 2.8858 4.61422C3.88306 3.15417 5.13161 2.00845 6.59457 1.21054C8.06863 0.407543 9.78211 0 11.688 0C12.3662 0.000516891 12.9168 0.553486 12.9168 1.23505ZM28.771 7.49696C29.4496 7.49696 30 6.94407 30 6.26294V1.23497C30 0.553488 29.4496 0.000951767 28.771 0.000951767C26.866 0.000951767 25.1517 0.408579 23.6785 1.21149C22.2148 2.00931 20.9664 3.15408 19.9693 4.61517C18.999 6.03595 18.2645 7.75052 17.786 9.71254C17.32 11.6255 17.0832 13.7917 17.0832 16.151V26.7657C17.0832 27.4476 17.6341 28 18.3125 28H28.771C29.4496 28 30 27.447 30 26.7657V16.151C30 15.4693 29.4496 14.9165 28.771 14.9165H24.9035C25.0841 9.99165 26.3828 7.49696 28.771 7.49696Z"
+                        fill="#634700"
+                      />
+                    </svg>
+                  </div>
+                  <blockquote class="feedback-item__blockquote">
+                    Not only does my resume look impressive—filled with the names and logos of world-class
+                    institutions—but these certificates also bring me closer to my career goals by validating the skills
+                    I've learned."
+                  </blockquote>
+                </div>
+              </div>
+              <div class="feedback__item flex-sb-center">
+                <div class="feedback-item__info">
+                  <img src="./assets/image/avatar3.jpg" alt="avatar" class="feedback-item__avatar" />
+                  <p class="feedback-item__name">Jack</p>
+                  <p class="feedback-item__role">Student of Web Design</p>
+                  <!-- <div class="dots">
+                  <span class="dot active-dot"></span>
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                </div> -->
+                </div>
+                <div class="feedback-item__content">
+                  <!-- <img src="./assets/image/open-quote.svg" alt="" class="open-quote" /> -->
+                  <div class="feedback-item__open-quote">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28" viewBox="0 0 30 28" fill="none">
+                      <path
+                        d="M12.9168 1.23505V6.26199C12.9168 6.94407 12.3663 7.49652 11.6875 7.49652C9.26544 7.49652 7.94779 9.99114 7.76491 14.9155H11.6875C12.3662 14.9155 12.9168 15.4688 12.9168 16.1501V26.7647C12.9168 27.4465 12.3663 27.999 11.6875 27.999H1.22938C0.550795 27.999 1.90735e-06 27.4459 1.90735e-06 26.7647V16.15C1.90735e-06 13.7896 0.237282 11.6235 0.703081 9.71055C1.1816 7.74949 1.91613 6.035 2.8858 4.61422C3.88306 3.15417 5.13161 2.00845 6.59457 1.21054C8.06863 0.407543 9.78211 0 11.688 0C12.3662 0.000516891 12.9168 0.553486 12.9168 1.23505ZM28.771 7.49696C29.4496 7.49696 30 6.94407 30 6.26294V1.23497C30 0.553488 29.4496 0.000951767 28.771 0.000951767C26.866 0.000951767 25.1517 0.408579 23.6785 1.21149C22.2148 2.00931 20.9664 3.15408 19.9693 4.61517C18.999 6.03595 18.2645 7.75052 17.786 9.71254C17.32 11.6255 17.0832 13.7917 17.0832 16.151V26.7657C17.0832 27.4476 17.6341 28 18.3125 28H28.771C29.4496 28 30 27.447 30 26.7657V16.151C30 15.4693 29.4496 14.9165 28.771 14.9165H24.9035C25.0841 9.99165 26.3828 7.49696 28.771 7.49696Z"
+                        fill="#634700"
+                      />
+                    </svg>
+                  </div>
+                  <blockquote class="feedback-item__blockquote">
+                    Not only does my resume look impressive—filled with the names and logos of world-class
+                    institutions—but these certificates also bring me closer to my career goals by validating the skills
+                    I've learned."
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="dots feedback__dots">
+            <span class="dot active-dot feedback__dot"></span>
+            <span class="dot feedback__dot"></span>
+            <span class="dot feedback__dot"></span>
+          </div>
+        </div>
+      </section>
+      <!-- features-->
+      <section class="feature">
+        <div class="main-content">
+          <!-- feature-head -->
+          <div class="feature__head mt-200">
+            <div class="feature__wrap">
+              <figure class="feature-head__images feature__col1">
+                <img src="./assets/image/features1.avif" alt="" class="feature-head__image feature__image--lower" />
+                <img src="./assets/image/features2.avif" alt="" class="feature-head__image" />
+              </figure>
+              <div class="feature__content feature__col2">
+                <h2 class="feature__heading heading heading2">Learner outcomes through our awesome platform</h2>
+                <p class="feature__desc desc">
+                  87% of people learning for professional development report career benefits like getting a promotion, a
+                  raise, or starting a new career.
+                </p>
+                <p class="feature__desc desc">Lesson Impact Report (2022)</p>
+                <a href="" class="btn medium-btn feature__btn feature__action-sign-up">Sign Up</a>
+              </div>
+            </div>
+          </div>
+          <!-- feature-tail -->
+          <div class="feature__tail mt-200">
+            <div class="feature__wrap">
+              <div class="feature__content feature__col1">
+                <h2 class="feature__heading heading heading2">
+                  Take the next step toward your personal and professional goals with Lesson.
+                </h2>
+                <p class="feature__desc desc">
+                  Take the next step toward. Join now to receive personalized and more recommendations from the full
+                  Coursera catalog.
+                </p>
+
+                <a href="" class="btn medium-btn feature__btn feature__action-read-more">Join Now</a>
+              </div>
+              <figure class="feature-tail__images feature__col2">
+                <img class="feature-tail__image" src="./assets/image/features3.avif" alt="" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- blog -->
+      <section class="blog mt-200">
+        <div class="main-content">
+          <div class="blog__head">
+            <h2 class="blog__heading heading heading2">Our blog</h2>
+            <p class="blog__desc desc">Read our regular travel blog and know the latest update of tour and travel</p>
+          </div>
+
+          <div class="blog__wrapper list-wrapper">
+            <div class="blog__list flexbox-sb-center-mt55-list">
+              <!-- blog-item1 -->
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog1.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog2.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog3.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog4.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog5.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog6.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog7.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog8.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+              <article class="blog__item flexitem-33width">
+                <figure class="blog-item__thumb">
+                  <a href="" class="blog-item__img-link">
+                    <img data-src="./assets/image/blog9.webp" alt="" class="blog-item__img thumb-img" />
+                  </a>
+                </figure>
+                <section class="blog-item__info">
+                  <span class="blog-item__date">21 November 2021</span>
+                  <h3 class="blog-item__title">
+                    <a href="">How to become a pro web designer in 2022 and get remot job?</a>
+                  </h3>
+                  <a href="" class="blog-item__read-more btn small-btn">Read More</a>
+                </section>
+              </article>
+            </div>
+          </div>
+          <!-- khi click dot sẽ slide blog-list -->
+
+          <div class="dots read-blog">
+            <span class="dot active-dot blog__dot"></span>
+            <span class="dot blog__dot"></span>
+            <span class="dot blog__dot"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="main-content">
+        <div class="row">
+          <div class="col">
+            <h3 class="title">Lesson.</h3>
+            <p class="desc">
+              Need to help for your dream Career? trust us. With Lesson, study becomes a lot easier with us.
+            </p>
+            <div class="socials">
+              <a href="">
+                <img src="./assets/image/Twitter.png" alt="" class="icon" />
+              </a>
+              <a href="">
+                <img src="./assets/image/Facebook.png" alt="" class="icon" />
+              </a>
+              <a href="">
+                <img src="./assets/image/Linkedin.png" alt="" class="icon" />
+              </a>
+              <a href="">
+                <img src="./assets/image/Instagram.png" alt="" class="icon" />
+              </a>
+            </div>
+          </div>
+          <div class="col">
+            <h3 class="title">Company</h3>
+            <ul class="col-list">
+              <li>
+                <a href="">About Us</a>
+              </li>
+              <li>
+                <a href="">Features</a>
+              </li>
+              <li>
+                <a href="">Our Pricing</a>
+              </li>
+              <li>
+                <a href="">Latest News</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3 class="title">Support</h3>
+            <ul class="col-list">
+              <li>
+                <a href="">FAQ’s</a>
+              </li>
+              <li>
+                <a href="">Terms & Conditions</a>
+              </li>
+              <li>
+                <a href="">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3 class="title">Address</h3>
+            <ul class="col-list">
+              <li>
+                <a href="">
+                  <strong>Location:</strong>
+                  27 Division St, New York, NY 10002, USA
+                </a>
+              </li>
+              <li>
+                <a href="">
+                  <strong>Email:</strong>
+                  email@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="">
+                  <strong>Phone:</strong>
+                  + 000 1234 567 890
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="copy-right">Copyright ©2022 webdesign.gdn All rights reserved</p>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
